@@ -7,7 +7,7 @@
 ### **Day 1 & 2** 
 
 After the first lectures we started brainstorming on some of the ideas we had gathered. Our brainstorming ended up with this 
-![First ideas](https://imgur.com/cSofmaz) 
+https://www.dropbox.com/s/k99dqgmhlpfmfak/startingIdeas.jpg?dl=0
 
 Our first idea was a game where the player had to find letters in a scene (point and click game) 
 ![Letter Getter](https://imgur.com/wn0bBn4) 
