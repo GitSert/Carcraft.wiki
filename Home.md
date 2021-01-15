@@ -44,3 +44,6 @@ We decided to add a vehicle cycle scene that is accessible from the garage too. 
 Melvin added the UI in the garage scene that lets you go to the vehicle cycle scene while Merijn and Deyan made the actual vehicle cycle scene.
 Melvin and Vlad added an NPC to the junkyard that makes our game focus more on the theme.
 Melvin and Merijn added a loading screen while Deyan made the volume and sensitivity sliders functional.
+Melvin added dialogue options with the npc in the junkyard, letting the children choose between a good and a bad option.
+Merijn added special part functionality.
+Melvin made car upgradeable while Deyan made the UI for beating all missions.
