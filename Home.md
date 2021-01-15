@@ -43,4 +43,4 @@ Vlad and Merijn improved the UI for the car selection screen in the dealership.
 We decided to add a vehicle cycle scene that is accessible from the garage too. (suggested by Deyan)
 Melvin added the UI in the garage scene that lets you go to the vehicle cycle scene while Merijn and Deyan made the actual vehicle cycle scene.
 Melvin and Vlad added an NPC to the junkyard that makes our game focus more on the theme.
-Melvin and Merijn added a loading screen.
+Melvin and Merijn added a loading screen while Deyan made the volume and sensitivity sliders functional.
