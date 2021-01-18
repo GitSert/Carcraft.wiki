@@ -47,3 +47,6 @@ Melvin and Merijn added a loading screen while Deyan made the volume and sensiti
 Melvin added dialogue options with the npc in the junkyard, letting the children choose between a good and a bad option.
 Merijn added special part functionality.
 Melvin made car upgradeable while Deyan made the UI for beating all missions.
+Vlad made the car model in the garage change to the car the player had.
+Vlad and Merijn made a tutorial.
+All of us converted the game from a unity standalone to a webgl build. This brought in quite some bugs. We were not able to work out all of those bugs for the web version but the standalone works fine.
