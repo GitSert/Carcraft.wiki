@@ -18,7 +18,7 @@ https://www.dropbox.com/s/rzkajmhqikf7xpy/TutorialSprint1.jpg?dl=0 https://www.d
 ## Sprint 1:
 We started started researching some of the possibilities we had to make this game come to life. Our first thoughts were already pointing to unity and we had already decided that we wanted to make the game 3D.
 We started making the first scenes since designing did not yet need any coding, thus, the garage and junkyard were created.
-We were slowing down a bit around the end of this sprint because none of us had any experience with coding in unity but we managed to get a good start by watching a lot of youtube tutorials and researching. Unity uses c# scripts so we had to learn how to use that.
+We were slowing down a bit around the end of this sprint because none of us had any experience with coding in unity but we managed to get a good start by watching a lot of youtube tutorials and researching. Unity uses c# scripts so we had to learn how to use that. We also looked at what exactly the kids would want in our game. Most of these suggestions became issues in our github repo.
 
 ## Sprint 2:
 This sprint is where everything really took off. We started doing everything step by step while really looking at the issues part of our project and splitting up tasks. Although we split the tasks up we still ended up having to work together a lot of times because we kept getting stuck on issues. We were not quite sure on our name yet so we decided to let the kids decide. We asked them which name out of 3 names (Carcraft, Junker Garage, Jalopy) they liked most and they all voted for Carcraft. We also met every day at 10 AM to share what we were doing that day and how the day before went.
